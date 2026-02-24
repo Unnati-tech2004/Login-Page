@@ -1,0 +1,56 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/all.css">
+    <link rel="stylesheet" href="../css/bootstrap.css">
+    <style>
+        .form-control
+        {
+            height: 60px;
+            margin-bottom: 15px;
+        }
+        .licon
+        {
+            height: 130px;
+            width: 130px;
+            font-size: 70px;
+            line-height: 130px !important;
+            text-align:center;
+            border-radius: 50%;
+            color: red;
+        }
+        @media screen and (min-width:0) and (max-width:600px)
+        {
+            .licon
+            {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container pt-5">
+        <div class="row mt-5">
+            <div class="col-sm-10 mx-auto mt-5 shadow-lg border p-5 position-relative" style="padding: 8% !important;">
+                <span class="border border-danger d-block licon text-danger position-absolute top-0 Start-50 translate-middle bg-light shadow-lg"> <i class="fa-solid fa-lock licon"></i></span>
+                <div class="row">
+                    <div class="col-sm-6 text-center">
+                        <div class="fs-2">Welcome to <b class="text-danger"> Admin login<i class="fa-solid fa-key"></i> </b></div>
+                        <p class="w-75 mx-auto">Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti corporis quod fugiat, saepe earum sapiente !</p>
+                    <p>
+                        <a href="#" class="btn btn-outline-danger">New User! Register Here</a>
+                    </p>
+                    </div>
+                    <div class="col-sm-6">
+                        <input type="email" placeholder="Userid" class="form-control">
+                        <input type="email" placeholder="Userid" class="form-control">
+                        <button class="form-control text-bg-danger"><i class="fa-solid fa-arrow-right-arrow-left"></i>Login</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
